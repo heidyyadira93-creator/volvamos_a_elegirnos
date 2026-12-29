@@ -1,0 +1,2 @@
+# Volvamos a elegirnos
+Abrir index.html en el navegador. La música se activa con el botón o al abrir la carta. Para GitHub Pages, subir el contenido de esta carpeta a un repositorio y activar Settings > Pages > Deploy from a branch > main / root. Las fotos son copias intactas de las seis imágenes recibidas. La música se extrajo sin recodificar del MP4. Publicar únicamente con autorización para compartir fotos, ilustraciones y música. Noindex no es una medida de privacidad.
